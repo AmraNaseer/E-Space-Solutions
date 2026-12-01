@@ -1,0 +1,5 @@
+Before publishing publicly:
+1. Review the SQL sample records and replace any real personal/contact details with fictional examples.
+2. Update YOUR_SQL_SERVER_NAME in App.config on your own computer only; do not commit personal machine names or credentials.
+3. The demo login comparisons were replaced with placeholders. Authentication must be redesigned/configured before the app can be used; the project has not been runtime-tested after cleanup.
+4. Screenshots were cropped from the submitted assignment report and show the application's documented UI.
